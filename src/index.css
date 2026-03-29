@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-background text-white font-sans overflow-hidden antialiased;
+    margin: 0;
+    padding: 0;
+  }
+}
+
+@layer components {
+  .nav-tab {
+    @apply px-4 py-2 text-xs font-bold uppercase tracking-widest text-gray-400 cursor-pointer transition-all duration-200 border border-transparent whitespace-nowrap;
+  }
+  .nav-tab.active {
+    @apply text-white border-white outline-none;
+  }
+  .transport-btn {
+    @apply p-2 rounded-md hover:bg-white/10 transition-colors cursor-pointer;
+  }
+  .accent-btn {
+    @apply bg-accent text-background px-4 py-1.5 rounded-sm font-bold text-xs uppercase tracking-tighter hover:brightness-110 active:scale-95 transition-all;
+  }
+}
